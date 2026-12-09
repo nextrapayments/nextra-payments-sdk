@@ -1,4 +1,4 @@
-# NEXTRA Payments SDK Learning Project
+# NEXTRA Payments SDK and API Development Project
 
 Original learning examples and SDK-style clients for the NEXTRA Payments public API.
 
