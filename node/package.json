@@ -1,0 +1,9 @@
+{
+  "name": "nextra-payments-node-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example": "node example.js"
+  }
+}
