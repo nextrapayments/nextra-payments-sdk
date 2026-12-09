@@ -1,6 +1,6 @@
 # NEXTRA Payments SDK and API Development Project
 
-Original learning examples and SDK-style clients for the NEXTRA Payments public API.
+Original API development examples and SDK-style clients for the NEXTRA Payments public API.
 
 - Official documentation: https://www.nextrapayments.com/docs
 - Official website: https://nextrapayments.com
